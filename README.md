@@ -13,6 +13,15 @@ The file structure is as following.
 - `src/` Contains source js files.
 - `dist/` Contains generated bookmarklets.
 
+## Build
+
+With Python 3 and pnpm available, run:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm build
+```
+
 ## License
 
 Licensed under the MIT license.
